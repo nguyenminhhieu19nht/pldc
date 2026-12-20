@@ -1,0 +1,1297 @@
+{
+  "schemaVersion": 1,
+  "courseId": "302053",
+  "title": "Pháp luật đại cương",
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "Những vấn đề cơ bản về nhà nước",
+      "order": 1,
+      "scopes": [
+        "midterm",
+        "final"
+      ],
+      "summary": "Nhà nước hình thành và tổ chức quyền lực công để quản lý xã hội; học khái niệm, đặc trưng, chức năng, hình thức và bộ máy theo đề cương học phần."
+    },
+    {
+      "id": "ch2",
+      "title": "Những vấn đề cơ bản về pháp luật",
+      "order": 2,
+      "scopes": [
+        "midterm",
+        "final"
+      ],
+      "summary": "Tìm hiểu nguồn gốc, khái niệm, đặc trưng và hình thức pháp luật; quan hệ pháp luật; thực hiện pháp luật; vi phạm và trách nhiệm pháp lý."
+    },
+    {
+      "id": "ch3",
+      "title": "Hiến pháp Việt Nam và quyền con người",
+      "order": 3,
+      "scopes": [
+        "midterm",
+        "final"
+      ],
+      "summary": "Đề cương nêu Hiến pháp 2013, các nguyên tắc và nhóm quyền; slide hiện trích trực tiếp sâu nhất chuyên đề quyền con người."
+    },
+    {
+      "id": "ch4",
+      "title": "Pháp luật hành chính và tố tụng hành chính",
+      "order": 4,
+      "scopes": [
+        "midterm",
+        "final"
+      ],
+      "summary": "Quan hệ quản lý hành chính, xử lý vi phạm, khiếu nại/tố cáo và khái quát cơ chế tố tụng hành chính theo phạm vi đề cương."
+    },
+    {
+      "id": "ch5",
+      "title": "Pháp luật hình sự và tố tụng hình sự",
+      "order": 5,
+      "scopes": [
+        "final"
+      ],
+      "summary": "Khái niệm tội phạm, cấu thành, trách nhiệm và hình phạt; nhận diện các giai đoạn giải quyết vụ án hình sự theo đề cương."
+    },
+    {
+      "id": "ch6",
+      "title": "Pháp luật dân sự và tố tụng dân sự",
+      "order": 6,
+      "scopes": [
+        "final"
+      ],
+      "summary": "Quan hệ nhân thân, tài sản, hôn nhân gia đình, thừa kế và cơ chế Tòa án giải quyết vụ án/việc dân sự."
+    },
+    {
+      "id": "ch7",
+      "title": "Pháp luật lao động",
+      "order": 7,
+      "scopes": [
+        "final"
+      ],
+      "summary": "Quan hệ lao động, hợp đồng, tiền lương, bảo hiểm; thời giờ và kỷ luật là nội dung tự học trong đề cương."
+    },
+    {
+      "id": "ch8",
+      "title": "Pháp luật kinh doanh",
+      "order": 8,
+      "scopes": [
+        "final"
+      ],
+      "summary": "Chủ thể kinh doanh, doanh nghiệp, thương mại, chế tài, giải thể/phá sản và trọng tài theo đề cương."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "l1-overview",
+      "chapterId": "ch1",
+      "title": "Nhà nước: quyền lực công và quản lý xã hội",
+      "summary": "Nhận diện nhà nước qua các đặc trưng và phân biệt chức năng với bộ máy.",
+      "minutes": 12,
+      "prerequisites": [],
+      "sections": [
+        {
+          "title": "Ý chính",
+          "text": "Trong học phần, nhà nước được học như một tổ chức quyền lực chính trị công cộng đặc biệt, thực hiện quản lý xã hội trên phạm vi lãnh thổ. Không nên đồng nhất nhà nước với một cơ quan riêng lẻ: Quốc hội, Chính phủ, Tòa án là các cơ quan trong bộ máy, còn nhà nước là chỉnh thể.",
+          "example": "Một trường đại học có nội quy và người quản lý nhưng không vì thế trở thành nhà nước: trường không có chủ quyền quốc gia và quyền lực công trên toàn lãnh thổ."
+        },
+        {
+          "title": "Bốn câu hỏi để ôn",
+          "text": "Hỏi nhà nước là gì; có đặc trưng nào; làm những chức năng gì; quyền lực được tổ chức theo hình thức và bộ máy nào. Đề cương tách Chương 1 thành chức năng đối nội/đối ngoại, hình thức nhà nước/hệ thống chính trị và bộ máy nhà nước.",
+          "example": "Tham gia tổ chức hợp tác quốc tế là ví dụ thường dùng để thảo luận chức năng đối ngoại; hãy giải thích căn cứ thay vì chỉ học nhãn."
+        }
+      ],
+      "takeaways": [
+        "Nhà nước là chỉnh thể quyền lực công, không phải một cơ quan đơn lẻ.",
+        "Đặc trưng, chức năng, hình thức và bộ máy là các câu hỏi khác nhau."
+      ],
+      "sources": [
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 270–303 (Chương 1)"
+        }
+      ],
+      "interaction": {
+        "type": "choice",
+        "prompt": "Một tổ chức có nội quy và hội viên. Dấu hiệu nào giúp phân biệt nó với nhà nước?",
+        "choices": [
+          {
+            "id": "public-power",
+            "text": "Chủ quyền quốc gia và quyền lực công trên lãnh thổ.",
+            "feedback": "Đúng: phân biệt bằng thuộc tính quyền lực công, không chỉ bằng nội quy."
+          },
+          {
+            "id": "members",
+            "text": "Có nhiều hội viên.",
+            "feedback": "Quy mô thành viên không làm một tổ chức thành nhà nước."
+          },
+          {
+            "id": "rules",
+            "text": "Có người quản lý và quy tắc nội bộ.",
+            "feedback": "Nhiều tổ chức có người quản lý và quy tắc; đây không phải dấu hiệu đủ."
+          }
+        ],
+        "answerId": "public-power"
+      }
+    },
+    {
+      "id": "l2-law-basics",
+      "chapterId": "ch2",
+      "title": "Pháp luật: quy tắc chung và quan hệ pháp luật",
+      "summary": "Phân biệt quy phạm pháp luật, quan hệ pháp luật và các cách thực hiện pháp luật.",
+      "minutes": 14,
+      "prerequisites": [
+        "l1-overview"
+      ],
+      "sections": [
+        {
+          "title": "Từ quy tắc đến quan hệ",
+          "text": "Pháp luật là hệ thống quy tắc xử sự chung được nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện. Khi một quy phạm điều chỉnh một quan hệ xã hội và có sự kiện pháp lý phù hợp, quyền và nghĩa vụ pháp lý có thể phát sinh giữa các chủ thể. Quan hệ pháp luật thường được phân tích qua chủ thể, nội dung quyền/nghĩa vụ và khách thể.",
+          "example": "Ký hợp đồng mua một chiếc xe làm phát sinh quyền yêu cầu giao xe và nghĩa vụ trả tiền; đó là quan hệ cụ thể, không phải bản thân quy phạm chung."
+        },
+        {
+          "title": "Thực hiện và vi phạm",
+          "text": "Đề cương yêu cầu học các hình thức thực hiện pháp luật, rồi phân biệt hành vi vi phạm và trách nhiệm pháp lý. Khi phân tích tình huống, kiểm tra có hành vi, có trái quy định, có lỗi và chủ thể có năng lực chịu trách nhiệm tương ứng hay không; không kết luận chỉ từ hậu quả xấu.",
+          "example": "Chậm giao hàng có thể làm phát sinh vấn đề hợp đồng dân sự/thương mại; chưa đủ dữ kiện để gọi đó là tội phạm."
+        }
+      ],
+      "takeaways": [
+        "Quy phạm chung khác quyền/nghĩa vụ cụ thể trong một quan hệ.",
+        "Không phải mọi hậu quả bất lợi đều là trách nhiệm hình sự."
+      ],
+      "sources": [
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 317–363 (Chương 2)"
+        }
+      ],
+      "interaction": {
+        "type": "choice",
+        "prompt": "Quy định chung về giao kết hợp đồng khác hợp đồng của hai người ở điểm nào?",
+        "choices": [
+          {
+            "id": "general-rule",
+            "text": "Quy định áp dụng chung; hợp đồng cụ thể xác lập quyền và nghĩa vụ cho các bên trong vụ việc.",
+            "feedback": "Đúng: phân biệt quy phạm với quan hệ cụ thể."
+          },
+          {
+            "id": "contract-law",
+            "text": "Mọi hợp đồng tự động là văn bản quy phạm pháp luật.",
+            "feedback": "Hợp đồng giữa các bên không tự biến thành văn bản quy phạm pháp luật."
+          },
+          {
+            "id": "dispute",
+            "text": "Chỉ khi kiện nhau mới có quan hệ pháp luật.",
+            "feedback": "Tranh chấp không phải điều kiện duy nhất để quyền và nghĩa vụ phát sinh."
+          }
+        ],
+        "answerId": "general-rule"
+      }
+    },
+    {
+      "id": "l3-constitution-rights",
+      "chapterId": "ch3",
+      "title": "Hiến pháp và quyền con người: cách đọc khái niệm",
+      "summary": "Phân biệt quyền con người với quyền công dân và nhận diện nhóm quyền mà không khẳng định luật hiện hành ngoài nguồn.",
+      "minutes": 15,
+      "prerequisites": [],
+      "sections": [
+        {
+          "title": "Phân biệt hai khái niệm",
+          "text": "Slide học phần mô tả quyền con người là các bảo đảm pháp lý phổ quát gắn với tự do và phẩm giá; quyền công dân gắn với tư cách thành viên của một nhà nước và được quy định trong pháp luật quốc gia. Hai nhóm có thể giao nhau nhưng không đồng nghĩa: câu hỏi “ai là chủ thể?” giúp tránh nhầm.",
+          "example": "Một người không có quốc tịch Việt Nam vẫn là con người và có quyền con người; quyền chính trị dành riêng cho công dân cần đọc theo quy định cụ thể."
+        },
+        {
+          "title": "Nhóm quyền và nguyên tắc",
+          "text": "Slide phân nhóm quyền dân sự, chính trị và quyền kinh tế, xã hội, văn hóa; đồng thời nhấn mạnh tính phổ biến, không thể phân chia và liên hệ/phụ thuộc. Đây là khung khái niệm trong tài liệu học phần, không thay cho việc tra văn bản cụ thể khi cần xác định quyền và giới hạn quyền.",
+          "example": "Quyền được học tập liên quan nhóm kinh tế-xã hội-văn hóa; quyền tham gia quản lý nhà nước thường được đặt trong nhóm dân sự-chính trị."
+        }
+      ],
+      "takeaways": [
+        "Quyền con người không bị giới hạn vào người có quốc tịch của một nước.",
+        "Phân nhóm quyền là công cụ học tập, không tự trả lời mọi tình huống pháp lý."
+      ],
+      "sources": [
+        {
+          "sourceId": "src-21a172da30a6",
+          "locator": "PPTX Chương 3, slide 3–7, 25–28"
+        },
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 364–402 (Chương 3)"
+        }
+      ],
+      "interaction": {
+        "type": "choice",
+        "prompt": "Theo slide, quyền được học tập nằm gần nhất trong nhóm nào?",
+        "choices": [
+          {
+            "id": "economic-social",
+            "text": "Kinh tế, xã hội và văn hóa.",
+            "feedback": "Đúng theo ví dụ của slide; cần tra văn bản cụ thể cho tình huống thực tế."
+          },
+          {
+            "id": "political-only",
+            "text": "Chỉ dân sự và chính trị.",
+            "feedback": "Slide liệt kê giáo dục trong nhóm kinh tế, xã hội và văn hóa."
+          },
+          {
+            "id": "none",
+            "text": "Không thuộc nhóm quyền con người.",
+            "feedback": "Slide nêu quyền giáo dục là ví dụ trong nhóm kinh tế, xã hội và văn hóa."
+          }
+        ],
+        "answerId": "economic-social"
+      }
+    },
+    {
+      "id": "l4-administrative",
+      "chapterId": "ch4",
+      "title": "Hành chính: quan hệ quản lý và xử lý vi phạm",
+      "summary": "Phân biệt quan hệ hành chính với tố tụng hành chính và phân loại phản ứng pháp lý.",
+      "minutes": 12,
+      "prerequisites": [
+        "l2-law-basics"
+      ],
+      "sections": [
+        {
+          "title": "Quan hệ hành chính",
+          "text": "Đề cương đặt trọng tâm vào đối tượng, phương pháp điều chỉnh và quan hệ pháp luật hành chính: thường phát sinh trong hoạt động quản lý nhà nước, nơi một bên thực hiện thẩm quyền công. Việc cơ quan nhà nước tham gia không tự động biến mọi quan hệ thành hành chính; cần hỏi họ đang thực hiện chức năng nào.",
+          "example": "Cơ quan có thẩm quyền ra quyết định xử phạt là hoạt động quản lý/xử lý hành chính; khiếu kiện quyết định đó tại Tòa án thuộc câu chuyện tố tụng hành chính."
+        },
+        {
+          "title": "Tự phân loại",
+          "text": "Vi phạm hành chính và xử phạt hành chính khác với hành vi phạm tội và hình phạt. Khi học, nhận diện căn cứ, chủ thể có thẩm quyền và loại thủ tục; các mức phạt/thời hạn phải tra văn bản hiện hành vì có thể đổi.",
+          "example": "Một người không đồng ý với quyết định hành chính có thể xem xét cơ chế khiếu nại hoặc khởi kiện hành chính theo điều kiện luật định; không nên gọi đơn khiếu nại là bản án."
+        }
+      ],
+      "takeaways": [
+        "Hành chính là lĩnh vực quản lý công; tố tụng hành chính là thủ tục giải quyết khiếu kiện.",
+        "Không ghi số tiền phạt hay thời hiệu nếu chưa kiểm tra văn bản áp dụng."
+      ],
+      "sources": [
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 403–450 (Chương 4)"
+        }
+      ],
+      "interaction": {
+        "type": "choice",
+        "prompt": "Một quyết định hành chính bị yêu cầu Tòa án xem xét. Nên phân biệt hai mảng nào?",
+        "choices": [
+          {
+            "id": "admin-and-procedure",
+            "text": "Quyết định thuộc hoạt động quản lý hành chính; thủ tục Tòa án xem xét thuộc tố tụng hành chính.",
+            "feedback": "Đúng: đối tượng bị kiện và cơ chế xem xét là hai lớp liên quan nhưng khác nhau."
+          },
+          {
+            "id": "all-legislation",
+            "text": "Cả hai đều là hoạt động lập pháp.",
+            "feedback": "Tình huống nói về quyết định quản lý và thủ tục khiếu kiện, không phải làm luật."
+          },
+          {
+            "id": "criminal",
+            "text": "Đây chắc chắn là tố tụng hình sự.",
+            "feedback": "Chưa có dữ kiện về tội phạm; không nên nhảy sang nhánh hình sự."
+          }
+        ],
+        "answerId": "admin-and-procedure"
+      }
+    },
+    {
+      "id": "l5-criminal",
+      "chapterId": "ch5",
+      "title": "Hình sự: từ dấu hiệu tội phạm đến thủ tục",
+      "summary": "Tách khái niệm tội phạm, trách nhiệm hình sự, hình phạt và tố tụng thành các bước suy luận.",
+      "minutes": 14,
+      "prerequisites": [
+        "l2-law-basics"
+      ],
+      "sections": [
+        {
+          "title": "Đừng suy từ hậu quả",
+          "text": "Đề cương yêu cầu học khái niệm/đặc điểm tội phạm, các yếu tố cấu thành, phân loại, trách nhiệm hình sự, hình phạt và các giai đoạn tố tụng. Một hành vi gây thiệt hại chưa đủ để người học tự kết luận có tội: phải đối chiếu đầy đủ quy định áp dụng và chứng cứ; việc kết tội thuộc cơ quan xét xử theo thủ tục luật định.",
+          "example": "Mất tài sản có thể dẫn đến tranh chấp bồi thường, xử phạt hành chính hoặc điều tra hình sự tùy hành vi, lỗi, giá trị và các dấu hiệu luật định; không thể quyết định chỉ bằng một dữ kiện."
+        },
+        {
+          "title": "Nội dung học phần và luật hiện hành",
+          "text": "Các tuổi chịu trách nhiệm, thời hiệu, cấu thành tội và khung hình phạt là quy tắc phụ thuộc điều luật cụ thể. Tài liệu này chỉ tạo bản đồ học theo đề cương, không xác nhận số điều hay mức phạt hiện hành.",
+          "example": "Khi ôn một tình huống, ghi riêng dữ kiện đã biết, dấu hiệu còn thiếu và điều luật cần tra thay vì đoán tội danh."
+        }
+      ],
+      "takeaways": [
+        "Tội phạm, trách nhiệm hình sự, hình phạt và tố tụng là các khái niệm khác nhau.",
+        "Không kết luận có tội từ hậu quả hoặc tên gọi đời thường."
+      ],
+      "sources": [
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 451–502 (Chương 5)"
+        }
+      ],
+      "interaction": {
+        "type": "choice",
+        "prompt": "Một sự việc gây thiệt hại. Cách kết luận nào phù hợp nhất trước khi đọc điều luật và chứng cứ?",
+        "choices": [
+          {
+            "id": "need-elements",
+            "text": "Chưa thể kết luận là tội phạm chỉ từ hậu quả; cần đối chiếu dấu hiệu cấu thành và căn cứ luật định.",
+            "feedback": "Đúng: hậu quả là dữ kiện, không thay thế việc xác định đầy đủ dấu hiệu pháp lý."
+          },
+          {
+            "id": "damage-crime",
+            "text": "Có thiệt hại thì đương nhiên là tội phạm.",
+            "feedback": "Thiệt hại không tự động làm phát sinh tội phạm."
+          },
+          {
+            "id": "victim-decides",
+            "text": "Bên bị thiệt hại yêu cầu thì Tòa án phải kết tội.",
+            "feedback": "Yêu cầu của một bên không thay thế căn cứ luật và thủ tục xét xử."
+          }
+        ],
+        "answerId": "need-elements"
+      }
+    },
+    {
+      "id": "l6-civil",
+      "chapterId": "ch6",
+      "title": "Dân sự và tố tụng: phân biệt vụ án với việc dân sự",
+      "summary": "Dùng dấu hiệu tranh chấp để chọn đúng nhánh thủ tục; nhận diện bước sơ bộ của giải quyết vụ án.",
+      "minutes": 16,
+      "prerequisites": [
+        "l2-law-basics"
+      ],
+      "sections": [
+        {
+          "title": "Luật nội dung và thủ tục",
+          "text": "Luật dân sự cho biết quyền/nghĩa vụ trong quan hệ dân sự; tố tụng dân sự cung cấp đường thủ tục để Tòa án giải quyết vụ việc. Theo slide, vụ án thường có tranh chấp và được khởi động bằng đơn khởi kiện; việc dân sự thường là yêu cầu Tòa án công nhận/không công nhận một sự kiện hoặc quyền, không có tranh chấp theo cấu trúc nguyên đơn-bị đơn.",
+          "example": "A kiện B đòi nợ vì B phủ nhận nghĩa vụ: tranh chấp, hướng vụ án. Hai người cùng yêu cầu công nhận thuận tình ly hôn: ví dụ việc dân sự trong slide."
+        },
+        {
+          "title": "Một quy trình, nhiều cổng kiểm tra",
+          "text": "Slide trình bày tuyến khái quát vụ án: khởi kiện, thụ lý, chuẩn bị xét xử/hòa giải, sơ thẩm và có thể phúc thẩm. Trước khi nói Tòa nào có thẩm quyền, cần phân loại lĩnh vực, cấp và lãnh thổ; chi tiết phải kiểm tra luật hiện hành vì mô hình tòa án đã thay đổi.",
+          "example": "Không biết nơi bị đơn cư trú thì không tự chọn địa phương tùy tiện; trước hết tra quy tắc và căn cứ lựa chọn trong Bộ luật áp dụng."
+        }
+      ],
+      "takeaways": [
+        "Vụ án gắn với tranh chấp; việc dân sự gắn với yêu cầu không tranh chấp theo cấu trúc bài giảng.",
+        "Phân loại vụ việc trước, xác định thẩm quyền sau."
+      ],
+      "sources": [
+        {
+          "sourceId": "src-7bcfbc9e2d74",
+          "locator": "PPTX Chương 6 TTDS, slide 5–9, 16–22"
+        },
+        {
+          "sourceId": "src-df65b8992224",
+          "locator": "PPTX Chương 6 HNGĐ, slide 2–3"
+        },
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 503–557 (Chương 6)"
+        }
+      ],
+      "interaction": {
+        "type": "choice",
+        "prompt": "A kiện B đòi tiền vay và B phủ nhận nghĩa vụ. Tình huống gần với nhánh nào?",
+        "choices": [
+          {
+            "id": "civil-case",
+            "text": "Vụ án dân sự: có tranh chấp và người khởi kiện yêu cầu Tòa án giải quyết.",
+            "feedback": "Đúng theo dấu hiệu bài giảng: tranh chấp, đơn khởi kiện và nguyên đơn/bị đơn."
+          },
+          {
+            "id": "civil-matter",
+            "text": "Việc dân sự: không có tranh chấp, chỉ xin công nhận một sự kiện.",
+            "feedback": "Tình huống nêu rõ bất đồng về nghĩa vụ nên không khớp ví dụ việc dân sự."
+          },
+          {
+            "id": "not-civil",
+            "text": "Không phải vụ việc dân sự vì liên quan tiền.",
+            "feedback": "Tranh chấp hợp đồng vay là ví dụ dân sự trong slide."
+          }
+        ],
+        "answerId": "civil-case"
+      }
+    },
+    {
+      "id": "l7-labour",
+      "chapterId": "ch7",
+      "title": "Lao động: nhận diện quan hệ lao động và hợp đồng",
+      "summary": "Tập trung vào dấu hiệu làm việc có trả lương và chịu quản lý; đánh dấu nội dung pháp luật có thể đổi.",
+      "minutes": 14,
+      "prerequisites": [
+        "l2-law-basics"
+      ],
+      "sections": [
+        {
+          "title": "Nhìn vào thực chất quan hệ",
+          "text": "Slide học phần mô tả quan hệ lao động qua việc làm thuê, sử dụng lao động và trả lương; người lao động làm theo thỏa thuận, được trả lương và chịu quản lý/điều hành/giám sát. Tên văn bản các bên đặt không phải yếu tố duy nhất để phân loại.",
+          "example": "Một thỏa thuận gọi là “cộng tác” nhưng mô tả lịch làm, lương và quản lý thường xuyên cần được xem xét theo nội dung thực tế, không chỉ theo tiêu đề."
+        },
+        {
+          "title": "Đọc cấu trúc hợp đồng",
+          "text": "Đề cương bao gồm giao kết/chấm dứt hợp đồng, tiền lương, bảo hiểm, thời giờ và kỷ luật. Slide C7 ghi các nguyên tắc thỏa thuận và thông tin cốt lõi hợp đồng; các mốc ngày, mức lương và bảo hiểm phụ thuộc quy định từng thời điểm nên ở đây không xem là xác nhận hiện hành.",
+          "example": "Khi đọc tình huống, đánh dấu công việc, nơi làm, thời hạn, lương và thời giờ; sau đó tra quy định đang áp dụng thay vì dùng một con số cũ từ slide."
+        }
+      ],
+      "takeaways": [
+        "Bản chất công việc và sự quản lý quan trọng hơn nhãn gọi thỏa thuận.",
+        "Mức lương, thử việc, bảo hiểm và thời hạn phải đối chiếu luật đúng thời điểm."
+      ],
+      "sources": [
+        {
+          "sourceId": "src-421ec23f9612",
+          "locator": "PPTX Chương 7, slide 9–12, 21–29, 40–51"
+        },
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 558–604 (Chương 7)"
+        }
+      ],
+      "interaction": {
+        "type": "choice",
+        "prompt": "Thỏa thuận mang tên “cộng tác” nhưng có trả lương và sự quản lý thường xuyên. Nên bắt đầu bằng cách nào?",
+        "choices": [
+          {
+            "id": "read-content",
+            "text": "Xem nội dung thực tế của công việc, trả công và quản lý; không chỉ nhìn tiêu đề.",
+            "feedback": "Đúng với hướng phân tích trên slide, nhưng kết luận cuối cần tra luật áp dụng."
+          },
+          {
+            "id": "trust-title",
+            "text": "Chỉ đọc tên hợp đồng rồi kết luận.",
+            "feedback": "Tên gọi không phải yếu tố duy nhất khi nội dung có đặc điểm quan hệ lao động."
+          },
+          {
+            "id": "labor-criminal",
+            "text": "Mặc định đây là một tội phạm.",
+            "feedback": "Chưa có dữ kiện về tội phạm; câu hỏi đang phân loại quan hệ lao động."
+          }
+        ],
+        "answerId": "read-content"
+      }
+    },
+    {
+      "id": "l8-business",
+      "chapterId": "ch8",
+      "title": "Kinh doanh: phân loại chủ thể và giao dịch",
+      "summary": "Dùng câu hỏi về chủ thể, hoạt động và tranh chấp để tìm đúng mảng kiến thức cần tra.",
+      "minutes": 12,
+      "prerequisites": [
+        "l2-law-basics"
+      ],
+      "sections": [
+        {
+          "title": "Chủ thể và hoạt động",
+          "text": "Đề cương yêu cầu học chủ thể kinh doanh/doanh nghiệp, thương nhân, hoạt động thương mại và chế tài. Đừng suy trách nhiệm của chủ sở hữu chỉ từ tên loại doanh nghiệp: phải xác định đúng loại hình, tư cách chủ thể, nghĩa vụ và quy định tại thời điểm phát sinh.",
+          "example": "Tranh chấp mua bán giữa hai doanh nghiệp có thể thuộc mảng kinh doanh-thương mại; việc một bên là công ty không tự giải quyết câu hỏi thẩm quyền hay biện pháp xử lý."
+        },
+        {
+          "title": "Kết thúc hoạt động và giải quyết tranh chấp",
+          "text": "Giải thể, phá sản và trọng tài thương mại là các chủ đề riêng trong đề cương. Chúng không đồng nghĩa: cần đọc điều kiện, chủ thể quyết định và hậu quả pháp lý của từng chế định trong văn bản phù hợp.",
+          "example": "Doanh nghiệp muốn chấm dứt hoạt động không thể chỉ gọi là “phá sản” trong giao tiếp; cần xác định tình trạng và thủ tục luật định."
+        }
+      ],
+      "takeaways": [
+        "Phân loại giao dịch và chủ thể trước khi chọn quy tắc.",
+        "Giải thể, phá sản và trọng tài là các chế định khác nhau."
+      ],
+      "sources": [
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 605–639 (Chương 8)"
+        }
+      ],
+      "interaction": {
+        "type": "choice",
+        "prompt": "Vì sao không nên dùng “giải thể” và “phá sản” như hai từ đồng nghĩa?",
+        "choices": [
+          {
+            "id": "separate-regimes",
+            "text": "Đề cương đặt đây là các chế định riêng; cần xác định điều kiện và thủ tục tương ứng.",
+            "feedback": "Đúng: cùng liên quan kết thúc hoạt động nhưng đề cương yêu cầu phân biệt."
+          },
+          {
+            "id": "same-regime",
+            "text": "Hai từ luôn có cùng điều kiện và hậu quả.",
+            "feedback": "Đề cương liệt kê riêng giải thể và phá sản; không thể coi mặc nhiên đồng nhất."
+          },
+          {
+            "id": "criminal-penalty",
+            "text": "Cả hai đều là hình phạt hình sự.",
+            "feedback": "Đề cương đặt chúng trong pháp luật kinh doanh, không gọi là hình phạt hình sự."
+          }
+        ],
+        "answerId": "separate-regimes"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-ch1-001",
+      "chapterId": "ch1",
+      "scopes": [
+        "midterm",
+        "final"
+      ],
+      "priority": 2,
+      "prompt": "Một hội nghề nghiệp có nội quy, hội viên và ban quản lý. Điều gì giúp phân biệt hội này với nhà nước?",
+      "choices": [
+        {
+          "id": "state-a",
+          "text": "Nhà nước có chủ quyền quốc gia và quyền lực công trên lãnh thổ; hội nghề nghiệp không có các thuộc tính đó.",
+          "feedback": "Đúng hướng: hãy nhận diện dấu hiệu quyền lực công và chủ quyền, không chỉ nhìn việc có quy tắc."
+        },
+        {
+          "id": "state-b",
+          "text": "Hội có nội quy nên mặc nhiên là nhà nước.",
+          "feedback": "Có quy tắc nội bộ không đủ để thành nhà nước; tổ chức xã hội cũng có thể có quy tắc."
+        },
+        {
+          "id": "state-c",
+          "text": "Nhà nước chỉ khác hội ở số lượng thành viên.",
+          "feedback": "Số thành viên không phải tiêu chí bản chất; hãy so chức năng và thuộc tính quyền lực."
+        }
+      ],
+      "answerId": "state-a",
+      "explanation": "Đề cương phân biệt nhà nước, hình thức và bộ máy; nội quy tự thân không tạo chủ quyền hay quyền lực công nhà nước.",
+      "steps": [
+        "Đừng đồng nhất tổ chức với nhà nước.",
+        "Kiểm tra chủ quyền và phạm vi quyền lực công."
+      ],
+      "example": "Một câu lạc bộ điều chỉnh thành viên nhưng không ban hành pháp luật cho toàn lãnh thổ.",
+      "prerequisites": [],
+      "lessonId": "l1-overview",
+      "sources": [
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 278–291 (mục 1.1, 1.4)"
+        }
+      ],
+      "reviewStatus": "author-created; derived from course outline"
+    },
+    {
+      "id": "q-ch1-002",
+      "chapterId": "ch1",
+      "scopes": [
+        "midterm",
+        "final"
+      ],
+      "priority": 2,
+      "prompt": "Việc một quốc gia tham gia quan hệ hợp tác với các quốc gia khác thuộc nhóm nội dung nào để phân tích chức năng nhà nước?",
+      "choices": [
+        {
+          "id": "function-a",
+          "text": "Đối ngoại, vì tình huống hướng ra quan hệ bên ngoài quốc gia.",
+          "feedback": "Đúng: căn cứ là hướng quan hệ giữa quốc gia với bên ngoài, không phải một cơ quan cụ thể."
+        },
+        {
+          "id": "function-b",
+          "text": "Đối nội, vì mọi chính sách đều chỉ hướng tới cư dân trong nước.",
+          "feedback": "Không đúng: tình huống nêu quan hệ với chủ thể/quốc gia bên ngoài."
+        },
+        {
+          "id": "function-c",
+          "text": "Bộ máy nhà nước, vì câu hỏi hỏi cơ quan nào thực hiện.",
+          "feedback": "Bộ máy là cấu trúc cơ quan; chức năng là nhóm hoạt động. Đề bài hỏi phân tích loại hoạt động."
+        }
+      ],
+      "answerId": "function-a",
+      "explanation": "Dùng hướng tác động để phân biệt đối nội và đối ngoại; đây là ví dụ khái niệm học phần, không phải kết luận về một văn kiện cụ thể.",
+      "steps": [
+        "Xác định đối tượng/hướng quan hệ.",
+        "Phân biệt hoạt động với cơ cấu cơ quan."
+      ],
+      "example": "Đàm phán hợp tác với nước khác là ví dụ điển hình để bàn về đối ngoại.",
+      "prerequisites": [
+        "l1-overview"
+      ],
+      "lessonId": "l1-overview",
+      "sources": [
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 283–288 (mục 1.2)"
+        }
+      ],
+      "reviewStatus": "author-created; derived from course outline"
+    },
+    {
+      "id": "q-ch2-001",
+      "chapterId": "ch2",
+      "scopes": [
+        "midterm",
+        "final"
+      ],
+      "priority": 3,
+      "prompt": "Hai bên ký thỏa thuận mua bán xe. Vì sao quan hệ cụ thể này khác với quy phạm pháp luật?",
+      "choices": [
+        {
+          "id": "law-a",
+          "text": "Thỏa thuận xác lập quyền và nghĩa vụ giữa các bên cụ thể; quy phạm đặt ra quy tắc chung để áp dụng cho trường hợp thuộc phạm vi của nó.",
+          "feedback": "Đúng: phân biệt tầng quy tắc chung với quan hệ cụ thể có chủ thể và quyền/nghĩa vụ."
+        },
+        {
+          "id": "law-b",
+          "text": "Không khác: mọi hợp đồng chính là một đạo luật.",
+          "feedback": "Hợp đồng không tự trở thành văn bản quy phạm pháp luật; nó tạo quan hệ giữa các bên theo khuôn khổ pháp luật."
+        },
+        {
+          "id": "law-c",
+          "text": "Quan hệ chỉ thành pháp luật khi hai bên kiện nhau.",
+          "feedback": "Tranh chấp không phải điều kiện duy nhất; quyền/nghĩa vụ có thể phát sinh từ quy phạm và sự kiện pháp lý."
+        }
+      ],
+      "answerId": "law-a",
+      "explanation": "Đề cương tách khái niệm pháp luật, quan hệ pháp luật và thành phần của quan hệ pháp luật.",
+      "steps": [
+        "Hỏi quy tắc nào áp dụng chung.",
+        "Hỏi ai có quyền/nghĩa vụ cụ thể trong sự kiện này."
+      ],
+      "example": "Quy tắc về giao kết hợp đồng là chung; hợp đồng của Mai và An là quan hệ cụ thể.",
+      "prerequisites": [
+        "l1-overview"
+      ],
+      "lessonId": "l2-law-basics",
+      "sources": [
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 325–342 (mục 2.1–2.6)"
+        }
+      ],
+      "reviewStatus": "author-created; derived from course outline"
+    },
+    {
+      "id": "q-ch3-001",
+      "chapterId": "ch3",
+      "scopes": [
+        "midterm",
+        "final"
+      ],
+      "priority": 3,
+      "prompt": "Một người nước ngoài ở Việt Nam có thể là chủ thể của quyền con người dù không phải công dân Việt Nam không?",
+      "choices": [
+        {
+          "id": "human-a",
+          "text": "Có; quyền con người gắn với con người, còn quyền công dân gắn với tư cách công dân theo pháp luật quốc gia.",
+          "feedback": "Đúng theo phân biệt khái niệm trên slide; từng quyền cụ thể vẫn phải xem điều kiện và quy định liên quan."
+        },
+        {
+          "id": "human-b",
+          "text": "Không; chỉ công dân mới có quyền con người.",
+          "feedback": "Bạn đang đồng nhất quyền con người với quyền công dân; slide phân biệt hai khái niệm."
+        },
+        {
+          "id": "human-c",
+          "text": "Có, nên mọi quyền công dân và quyền con người luôn giống hệt nhau.",
+          "feedback": "Có thể giao nhau nhưng hai khái niệm không đồng nhất; slide gắn quyền công dân với nhà nước."
+        }
+      ],
+      "answerId": "human-a",
+      "explanation": "Câu hỏi kiểm tra đúng nội dung slide, không khẳng định phạm vi của một quyền cụ thể theo luật hiện hành.",
+      "steps": [
+        "Xác định khái niệm hỏi là quyền con người hay quyền công dân.",
+        "Không suy rộng kết luận khái quát thành quy tắc cho từng quyền."
+      ],
+      "example": "Quyền gắn với phẩm giá con người không phụ thuộc việc người đó mang quốc tịch Việt Nam.",
+      "prerequisites": [],
+      "lessonId": "l3-constitution-rights",
+      "sources": [
+        {
+          "sourceId": "src-21a172da30a6",
+          "locator": "PPTX Chương 3, slide 3–6"
+        }
+      ],
+      "reviewStatus": "author-created; slide-grounded; law not independently verified"
+    },
+    {
+      "id": "q-ch3-002",
+      "chapterId": "ch3",
+      "scopes": [
+        "midterm",
+        "final"
+      ],
+      "priority": 2,
+      "prompt": "Theo cách phân nhóm trong slide, quyền được học tập được xếp gần nhất vào nhóm nào?",
+      "choices": [
+        {
+          "id": "rights-a",
+          "text": "Quyền kinh tế, xã hội và văn hóa.",
+          "feedback": "Đúng theo khung phân nhóm được giảng trên slide; phân nhóm không thay thế tra cứu quyền cụ thể."
+        },
+        {
+          "id": "rights-b",
+          "text": "Chỉ quyền chính trị.",
+          "feedback": "Slide liệt kê giáo dục trong các quyền kinh tế, xã hội, văn hóa."
+        },
+        {
+          "id": "rights-c",
+          "text": "Không thuộc quyền con người.",
+          "feedback": "Slide nêu giáo dục là ví dụ trong nhóm quyền kinh tế, xã hội, văn hóa."
+        }
+      ],
+      "answerId": "rights-a",
+      "explanation": "Slide liệt kê quyền giáo dục trong nội dung quyền kinh tế, xã hội và văn hóa.",
+      "steps": [
+        "Nhớ hai nhóm lĩnh vực lớn trên slide.",
+        "Đối chiếu ví dụ cụ thể với nhóm."
+      ],
+      "example": "Việc học tập là ví dụ gắn với quyền kinh tế-xã hội-văn hóa trong bài giảng.",
+      "prerequisites": [
+        "l3-constitution-rights"
+      ],
+      "lessonId": "l3-constitution-rights",
+      "sources": [
+        {
+          "sourceId": "src-21a172da30a6",
+          "locator": "PPTX Chương 3, slide 27–28"
+        }
+      ],
+      "reviewStatus": "author-created; slide-grounded"
+    },
+    {
+      "id": "q-ch4-001",
+      "chapterId": "ch4",
+      "scopes": [
+        "midterm",
+        "final"
+      ],
+      "priority": 2,
+      "prompt": "Tòa án xem xét yêu cầu hủy một quyết định hành chính. Nên phân biệt hai mảng kiến thức nào?",
+      "choices": [
+        {
+          "id": "admin-a",
+          "text": "Quyết định thuộc hoạt động quản lý hành chính; thủ tục Tòa án xem xét khiếu kiện thuộc tố tụng hành chính.",
+          "feedback": "Đúng: đối tượng bị kiện và cơ chế xét xử là hai lớp liên quan nhưng khác nhau."
+        },
+        {
+          "id": "admin-b",
+          "text": "Cả hai đều là hoạt động lập pháp.",
+          "feedback": "Tình huống nói về quyết định quản lý và cơ chế xét khiếu kiện, không phải làm luật."
+        },
+        {
+          "id": "admin-c",
+          "text": "Đây chắc chắn là vụ án hình sự.",
+          "feedback": "Chưa có dữ kiện về tội phạm; việc khiếu kiện quyết định hành chính không tự là tố tụng hình sự."
+        }
+      ],
+      "answerId": "admin-a",
+      "explanation": "Đề cương đặt riêng pháp luật hành chính và tố tụng hành chính; câu hỏi là phân biệt khái niệm chứ không kết luận thẩm quyền cụ thể.",
+      "steps": [
+        "Xác định quyết định/hành vi ban đầu.",
+        "Xác định thủ tục dùng để yêu cầu cơ quan xét xử xem xét."
+      ],
+      "example": "Một quyết định xử phạt và đơn khởi kiện quyết định đó là hai đối tượng pháp lý khác nhau.",
+      "prerequisites": [
+        "l2-law-basics"
+      ],
+      "lessonId": "l4-administrative",
+      "sources": [
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 411–428 (Chương 4)"
+        }
+      ],
+      "reviewStatus": "author-created; derived from course outline"
+    },
+    {
+      "id": "q-ch5-001",
+      "chapterId": "ch5",
+      "scopes": [
+        "final"
+      ],
+      "priority": 2,
+      "prompt": "Một sự việc gây thiệt hại. Cách kết luận nào phù hợp nhất trước khi đọc điều luật và chứng cứ?",
+      "choices": [
+        {
+          "id": "crime-a",
+          "text": "Chưa thể kết luận là tội phạm chỉ từ hậu quả; cần đối chiếu dấu hiệu cấu thành và căn cứ luật định.",
+          "feedback": "Đúng: hậu quả là một dữ kiện, không thay thế việc xác định đầy đủ dấu hiệu pháp lý."
+        },
+        {
+          "id": "crime-b",
+          "text": "Có thiệt hại thì đương nhiên là tội phạm.",
+          "feedback": "Thiệt hại không tự động làm phát sinh tội phạm; có thể là quan hệ/trách nhiệm thuộc nhánh khác."
+        },
+        {
+          "id": "crime-c",
+          "text": "Nếu bên bị thiệt hại yêu cầu thì Tòa án phải kết tội.",
+          "feedback": "Yêu cầu của một bên không thay thế căn cứ luật và thủ tục xét xử."
+        }
+      ],
+      "answerId": "crime-a",
+      "explanation": "Câu hỏi bám yêu cầu đề cương về khái niệm, đặc điểm và yếu tố cấu thành tội phạm; không nêu điều luật hiện hành cụ thể.",
+      "steps": [
+        "Tách dữ kiện hậu quả khỏi kết luận pháp lý.",
+        "Liệt kê dấu hiệu còn cần xác minh.",
+        "Tra điều luật đúng thời điểm."
+      ],
+      "example": "Mất tài sản có thể phát sinh bồi thường hoặc thủ tục khác; phải có đủ căn cứ mới xác định nhánh hình sự.",
+      "prerequisites": [
+        "l2-law-basics"
+      ],
+      "lessonId": "l5-criminal",
+      "sources": [
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 459–480 (Chương 5)"
+        }
+      ],
+      "reviewStatus": "author-created; derived from course outline"
+    },
+    {
+      "id": "q-ch6-001",
+      "chapterId": "ch6",
+      "scopes": [
+        "final"
+      ],
+      "priority": 3,
+      "prompt": "A kiện B đòi tiền vay vì B phủ nhận nghĩa vụ. Tình huống gần với nhánh nào theo slide tố tụng dân sự?",
+      "choices": [
+        {
+          "id": "civil-a",
+          "text": "Vụ án dân sự: có tranh chấp và người khởi kiện yêu cầu Tòa án giải quyết.",
+          "feedback": "Đúng theo dấu hiệu bài giảng: tranh chấp, đơn khởi kiện và nguyên đơn/bị đơn."
+        },
+        {
+          "id": "civil-b",
+          "text": "Việc dân sự: không có tranh chấp, chỉ xin công nhận một sự kiện.",
+          "feedback": "Tình huống nêu rõ bất đồng về nghĩa vụ nên không khớp ví dụ việc dân sự."
+        },
+        {
+          "id": "civil-c",
+          "text": "Không phải vụ việc dân sự vì liên quan tiền.",
+          "feedback": "Tranh chấp hợp đồng vay là ví dụ dân sự trong slide; tiền không loại trừ thẩm quyền dân sự."
+        }
+      ],
+      "answerId": "civil-a",
+      "explanation": "Áp dụng tiêu chí có/không có tranh chấp; không suy luận từ loại tài sản đơn lẻ.",
+      "steps": [
+        "Tìm xem có bất đồng quyền/lợi ích không.",
+        "Nếu có, nhận diện yêu cầu khởi kiện và các bên.",
+        "Thẩm quyền cụ thể cần tra luật hiện hành."
+      ],
+      "example": "Slide dùng ví dụ A kiện B đòi 500 triệu theo hợp đồng vay.",
+      "prerequisites": [
+        "l2-law-basics"
+      ],
+      "lessonId": "l6-civil",
+      "sources": [
+        {
+          "sourceId": "src-7bcfbc9e2d74",
+          "locator": "PPTX Chương 6 TTDS, slide 6–9, 18"
+        }
+      ],
+      "reviewStatus": "author-created; slide-grounded; law not independently verified"
+    },
+    {
+      "id": "q-ch7-001",
+      "chapterId": "ch7",
+      "scopes": [
+        "final"
+      ],
+      "priority": 3,
+      "prompt": "Một thỏa thuận tên “cộng tác” quy định trả lương và người thuê thường xuyên quản lý, giám sát công việc. Nên làm gì trước?",
+      "choices": [
+        {
+          "id": "labor-a",
+          "text": "Xem xét nội dung thực tế của việc làm có trả lương và sự quản lý, không chỉ dựa tên gọi.",
+          "feedback": "Đúng với hướng phân tích trên slide: nội dung quan hệ quan trọng hơn nhãn hợp đồng."
+        },
+        {
+          "id": "labor-b",
+          "text": "Kết luận chắc chắn không phải quan hệ lao động vì tiêu đề không ghi “hợp đồng lao động”.",
+          "feedback": "Tên gọi khác không tự quyết định; slide nhấn vào nội dung trả lương và quản lý."
+        },
+        {
+          "id": "labor-c",
+          "text": "Kết luận ngay có vi phạm hình sự.",
+          "feedback": "Không có dữ kiện về tội phạm; câu hỏi chỉ yêu cầu nhận diện quan hệ cần xem xét."
+        }
+      ],
+      "answerId": "labor-a",
+      "explanation": "Slide nêu thỏa thuận tên gọi khác nhưng có nội dung việc làm trả công và quản lý có thể được xem là hợp đồng lao động; cần tra luật áp dụng cụ thể.",
+      "steps": [
+        "Tách tên gọi khỏi nội dung thực tế.",
+        "Ghi nhận trả công, công việc và sự quản lý.",
+        "Đối chiếu văn bản đúng thời điểm trước khi kết luận."
+      ],
+      "example": "Lịch làm do bên thuê phân công và giám sát thường xuyên là dữ kiện cần xem, chưa tự nó quyết định kết quả pháp lý.",
+      "prerequisites": [
+        "l2-law-basics"
+      ],
+      "lessonId": "l7-labour",
+      "sources": [
+        {
+          "sourceId": "src-421ec23f9612",
+          "locator": "PPTX Chương 7, slide 13, 22"
+        }
+      ],
+      "reviewStatus": "author-created; slide-grounded; law not independently verified"
+    },
+    {
+      "id": "q-ch8-001",
+      "chapterId": "ch8",
+      "scopes": [
+        "final"
+      ],
+      "priority": 2,
+      "prompt": "Một doanh nghiệp dự kiến chấm dứt hoạt động. Vì sao không nên dùng “giải thể” và “phá sản” như hai từ đồng nghĩa?",
+      "choices": [
+        {
+          "id": "business-a",
+          "text": "Đề cương đặt đây là các chế định riêng; cần xác định điều kiện và thủ tục tương ứng thay vì chỉ dựa cách nói thông thường.",
+          "feedback": "Đúng: cùng liên quan kết thúc hoạt động nhưng đề cương yêu cầu phân biệt."
+        },
+        {
+          "id": "business-b",
+          "text": "Hai từ luôn có cùng điều kiện và hậu quả.",
+          "feedback": "Đề cương liệt kê riêng giải thể và phá sản; không thể coi mặc nhiên đồng nhất."
+        },
+        {
+          "id": "business-c",
+          "text": "Cả hai đều là hình phạt hình sự.",
+          "feedback": "Đề cương đặt chúng trong pháp luật kinh doanh, không gọi là hình phạt hình sự."
+        }
+      ],
+      "answerId": "business-a",
+      "explanation": "Đề cương xác định giải thể/phá sản là chủ đề riêng; câu hỏi không cố đưa ra điều kiện hiện hành cụ thể.",
+      "steps": [
+        "Xác định doanh nghiệp và tình trạng thực tế.",
+        "Chọn đúng chế định cần tra.",
+        "Kiểm tra điều kiện, thủ tục và hậu quả trong luật áp dụng."
+      ],
+      "example": "Nghĩa vụ nợ và khả năng thanh toán là dữ kiện cần phân tích theo quy định liên quan, không đoán chỉ từ từ “đóng cửa”.",
+      "prerequisites": [
+        "l2-law-basics"
+      ],
+      "lessonId": "l8-business",
+      "sources": [
+        {
+          "sourceId": "src-c112e20ba479",
+          "locator": "DOCX đề cương, khối 613–621 (mục 8.1–8.4)"
+        }
+      ],
+      "reviewStatus": "author-created; derived from course outline"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "a-ch1-boundary",
+      "chapterId": "ch1",
+      "kind": "Tình huống tự luyện",
+      "title": "Hội nghề nghiệp có phải là nhà nước?",
+      "prompt": "Một hội có nội quy, hội viên, ban quản lý và tài sản chung. Hãy nêu hai điểm giống bề ngoài với một tổ chức nhà nước và hai dấu hiệu quan trọng để phân biệt. Kết luận trong 4–6 câu; không cần tra luật hiện hành.",
+      "solution": "Gợi ý tự kiểm: nội quy và người quản lý có thể xuất hiện ở nhiều tổ chức. Hãy dùng khái niệm quyền lực công và chủ quyền/lãnh thổ theo phạm vi đề cương; đừng kết luận chỉ từ tên gọi hoặc quy mô.",
+      "questionIds": ["q-ch1-001"],
+      "sources": [{"sourceId":"src-c112e20ba479","locator":"DOCX đề cương, khối 270–303 (Chương 1)"}]
+    },
+    {
+      "id": "a-ch2-contract",
+      "chapterId": "ch2",
+      "kind": "Phân biệt khái niệm",
+      "title": "Quy tắc chung và quyền nghĩa vụ cụ thể",
+      "prompt": "A bán xe cho B bằng một hợp đồng. Tách câu trả lời thành ba phần: quy tắc chung có vai trò gì; hợp đồng làm phát sinh quan hệ cụ thể nào; dữ kiện nào còn thiếu nếu muốn xác định hậu quả khi một bên không thực hiện?",
+      "solution": "Gợi ý tự kiểm: phân biệt quy phạm với quan hệ pháp luật cụ thể; nêu quyền/nghĩa vụ mỗi bên; không tự suy ra vi phạm hay trách nhiệm nếu chưa biết thỏa thuận và dữ kiện thực tế.",
+      "questionIds": ["q-ch2-001"],
+      "sources": [{"sourceId":"src-c112e20ba479","locator":"DOCX đề cương, khối 317–363 (Chương 2)"}]
+    },
+    {
+      "id": "a-ch3-rights",
+      "chapterId": "ch3",
+      "kind": "Đọc và phân loại",
+      "title": "Quyền con người và quyền công dân",
+      "prompt": "Dựa trên phần khái niệm trong slide, giải thích vì sao một người chưa có quốc tịch Việt Nam vẫn có thể được nói đến như chủ thể quyền con người. Sau đó cho một câu hỏi cần tra văn bản cụ thể trước khi kết luận về quyền công dân.",
+      "solution": "Gợi ý tự kiểm: quyền con người gắn với con người; quyền công dân gắn với tư cách công dân theo pháp luật quốc gia. Không suy ra rằng mọi quyền và giới hạn áp dụng giống nhau trong mọi trường hợp.",
+      "questionIds": ["q-ch3-001","q-ch3-002"],
+      "sources": [{"sourceId":"src-21a172da30a6","locator":"Slide 3–7, 25–28"}]
+    },
+    {
+      "id": "a-ch4-review",
+      "chapterId": "ch4",
+      "kind": "Sắp xếp lập luận",
+      "title": "Một quyết định hành chính bị khiếu kiện",
+      "prompt": "Một người yêu cầu Tòa án xem xét một quyết định do cơ quan quản lý ban hành. Hãy lập dàn ý gồm: quyết định/hoạt động cần nhận diện; nhánh pháp luật tố tụng có thể liên quan theo tên chương; dữ kiện cần xác minh trước khi kết luận.",
+      "solution": "Gợi ý tự kiểm: tách hoạt động quản lý hành chính khỏi thủ tục tố tụng hành chính. Không kết luận thẩm quyền, thời hạn hoặc kết quả vụ việc khi đề bài không cung cấp căn cứ và tình tiết.",
+      "questionIds": ["q-ch4-001"],
+      "sources": [{"sourceId":"src-c112e20ba479","locator":"DOCX đề cương, khối 403–453 (Chương 4)"}]
+    },
+    {
+      "id": "a-ch5-crime",
+      "chapterId": "ch5",
+      "kind": "Kiểm tra dữ kiện",
+      "title": "Thiệt hại chưa tự chứng minh tội phạm",
+      "prompt": "Một tài sản bị hư hỏng nhưng chưa rõ nguyên nhân, người thực hiện, lỗi hoặc hoàn cảnh. Viết danh sách ít nhất bốn nhóm dữ kiện cần xác minh trước khi dùng kết luận hình sự; phân biệt dữ kiện cần tìm với kết luận pháp lý.",
+      "solution": "Gợi ý tự kiểm: hành vi, quan hệ nhân quả, lỗi, chủ thể và các dấu hiệu luật định có thể cần xem xét. Đây là khung học tập; không xác định tội danh hay trách nhiệm từ một dữ kiện đơn lẻ.",
+      "questionIds": ["q-ch5-001"],
+      "sources": [{"sourceId":"src-c112e20ba479","locator":"DOCX đề cương, khối 454–505 (Chương 5)"}]
+    },
+    {
+      "id": "a-ch6-civil",
+      "chapterId": "ch6",
+      "kind": "Phân loại tình huống",
+      "title": "Tranh chấp vay tiền và yêu cầu Tòa án",
+      "prompt": "A nói đã cho B vay; B phủ nhận. Hãy phân loại sơ bộ đây là tình huống có tranh chấp hay không, xác định vai trò nguyên đơn/bị đơn theo dữ kiện hiện có, rồi ghi hai tài liệu/chứng cứ có thể cần xem xét. Không dự đoán kết quả xét xử.",
+      "solution": "Gợi ý tự kiểm: có bất đồng về nghĩa vụ và yêu cầu giải quyết là dấu hiệu của tranh chấp. Vai trò tố tụng cần dựa vào đơn và hồ sơ thực tế; chứng cứ chỉ được đánh giá theo thủ tục áp dụng.",
+      "questionIds": ["q-ch6-001"],
+      "sources": [{"sourceId":"src-7bcfbc9e2d74","locator":"Slide 5–9, 16–22"}]
+    },
+    {
+      "id": "a-ch7-labour",
+      "chapterId": "ch7",
+      "kind": "Đọc dữ kiện",
+      "title": "Tên hợp đồng và nội dung công việc",
+      "prompt": "Một giấy tờ gọi người làm là “cộng tác viên”, trả tiền hàng tháng, ấn định lịch và có người quản lý. Nêu các dữ kiện có ích để phân tích bản chất quan hệ; vì sao chỉ dựa vào tiêu đề giấy tờ là chưa đủ?",
+      "solution": "Gợi ý tự kiểm: xem công việc thực tế, cách trả công và sự quản lý/điều hành theo nội dung học. Muốn kết luận cho vụ việc thật phải đối chiếu văn bản đang có hiệu lực và đầy đủ tình tiết.",
+      "questionIds": ["q-ch7-001"],
+      "sources": [{"sourceId":"src-421ec23f9612","locator":"Slide 9–12, 21–29, 40–51"}]
+    },
+    {
+      "id": "a-ch8-business",
+      "chapterId": "ch8",
+      "kind": "So sánh chế định",
+      "title": "Chọn câu hỏi trước khi tìm thủ tục chấm dứt doanh nghiệp",
+      "prompt": "Chủ doanh nghiệp nói “muốn đóng cửa”. Viết ba câu hỏi làm rõ tình trạng và mục tiêu trước khi phân biệt giải thể với phá sản. Nêu vì sao không nên thay hai khái niệm bằng từ “ngừng kinh doanh”.",
+      "solution": "Gợi ý tự kiểm: làm rõ tình trạng nghĩa vụ, khả năng thanh toán và quyết định/tình huống thực tế; sau đó tra điều kiện, thủ tục và hậu quả của chế định phù hợp. Không đưa ra tư vấn pháp lý từ thông tin quá ít.",
+      "questionIds": ["q-ch8-001"],
+      "sources": [{"sourceId":"src-c112e20ba479","locator":"DOCX đề cương, khối 613–621 (mục 8.1–8.4)"}]
+    }
+  ],
+  "exams": [
+    {
+      "id": "mock-mid-302053-01",
+      "title": "Luyện giữa kỳ (mô phỏng) — phạm vi giả định C1–C4",
+      "scope": "midterm",
+      "questionIds": [
+        "q-ch1-001",
+        "q-ch1-002",
+        "q-ch2-001",
+        "q-ch3-001",
+        "q-ch3-002",
+        "q-ch4-001"
+      ],
+      "durationMinutes": 15,
+      "kind": "mock",
+      "description": "Đề luyện tự biên soạn, 15 phút là thời lượng giả định để luyện tập, không phải thời lượng thi chính thức. Đề cương không ấn định phạm vi giữa kỳ; C1–C4 chỉ là lựa chọn ôn tập giả định."
+    },
+    {
+      "id": "mock-final-302053-01",
+      "title": "Luyện cuối kỳ (mô phỏng) — câu hỏi đại diện 8 chương",
+      "scope": "final",
+      "questionIds": [
+        "q-ch1-001",
+        "q-ch2-001",
+        "q-ch3-001",
+        "q-ch4-001",
+        "q-ch5-001",
+        "q-ch6-001",
+        "q-ch7-001",
+        "q-ch8-001"
+      ],
+      "durationMinutes": 20,
+      "kind": "mock",
+      "description": "Đề luyện tự biên soạn, 20 phút là thời lượng giả định cho 8 câu, không đại diện format hoặc thời lượng thi chính thức."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-c112e20ba479",
+      "title": "Đề cương chi tiết Pháp luật đại cương 302053, phiên bản 3.8",
+      "kind": "course-outline",
+      "publisher": "Trường Đại học Tôn Đức Thắng, Khoa Luật",
+      "date": "2026-12-17 (ngày cập nhật ghi trong tài liệu)",
+      "locator": "Khối XML/đoạn trong DOCX; số trang không ổn định",
+      "status": "primary-course-source",
+      "notes": "Đề cương ghi ngày biên soạn 12/08/2026; nội dung và cấu trúc chương là căn cứ chính. Không phải xác nhận tình trạng hiệu lực pháp luật."
+    },
+    {
+      "id": "src-21a172da30a6",
+      "title": "302053 Chương 3: Khái quát về Hiến pháp và Hiến pháp Việt Nam",
+      "kind": "lecture-slides",
+      "publisher": "Khoa Luật, Trường Đại học Tôn Đức Thắng",
+      "date": "2026-07-30 (ngày hiển thị trên slide)",
+      "locator": "Slide 1–40; nội dung trích trực tiếp quyền con người tập trung ở slide 3–7, 25–28",
+      "status": "primary-course-source",
+      "notes": "Không suy rộng nội dung slide quyền con người thành xác minh toàn bộ Hiến pháp hiện hành."
+    },
+    {
+      "id": "src-df65b8992224",
+      "title": "302053 Chương 6: Pháp luật dân sự và tố tụng dân sự — bài giảng Hôn nhân gia đình",
+      "kind": "lecture-slides",
+      "publisher": "Khoa Luật, Trường Đại học Tôn Đức Thắng",
+      "date": "2026-04-29 (ngày hiển thị trên slide)",
+      "locator": "33 slide; slide 2–3 đặt vị trí mục 6.4 trong Chương 6",
+      "status": "primary-course-source",
+      "notes": "Dùng làm căn cứ phạm vi; số điều trong slide chưa được đối chiếu độc lập."
+    },
+    {
+      "id": "src-7bcfbc9e2d74",
+      "title": "302053 Chương 6: Pháp luật dân sự và tố tụng dân sự — bài giảng TTDS",
+      "kind": "lecture-slides",
+      "publisher": "Khoa Luật, Trường Đại học Tôn Đức Thắng",
+      "date": "2026-04-29 (ngày hiển thị trên slide)",
+      "locator": "Slide 5–9, 16–22 cho nội dung dùng trong bài",
+      "status": "primary-course-source",
+      "notes": "Slide 1 ít chữ; phần trích đầy đủ và ghi chú giảng viên được giữ riêng. Một số cập nhật pháp luật trong slide chưa được xác minh độc lập."
+    },
+    {
+      "id": "src-421ec23f9612",
+      "title": "302053 Chương 7: Pháp luật lao động",
+      "kind": "lecture-slides",
+      "publisher": "Khoa Luật, Trường Đại học Tôn Đức Thắng",
+      "date": "2024-10-01 (ngày hiển thị trên slide)",
+      "locator": "Slide 9–12, 21–29, 40–51",
+      "status": "primary-course-source",
+      "notes": "Slide chứa quy định/mốc theo các văn bản 2019/2014 và ví dụ 2025; các con số không được coi là luật hiện hành đã kiểm chứng."
+    },
+    {
+      "id": "src-352a5b2e61a2",
+      "title": "Giáo trình Pháp luật đại cương — bản PDF trong thư mục học tập",
+      "kind": "reference-pdf",
+      "publisher": "Bản tải từ Studocu; thông tin NXB hiện trong tên tệp, chưa xác nhận bản phát hành",
+      "date": null,
+      "locator": "240 trang PDF; 239 trang cần xem xét bằng mắt, lớp chữ không đủ để trích văn bản",
+      "status": "private-unverified",
+      "notes": "Không dùng làm nguồn cho nội dung/đáp án công khai cho đến khi kiểm tra bản scan, ấn bản và quyền sử dụng."
+    },
+    {
+      "id": "src-e0925226885d",
+      "title": "Câu hỏi trắc nghiệm PLĐC cuối kỳ",
+      "kind": "question-bank-pdf",
+      "publisher": "Studocu, người biên soạn/phiên bản chưa xác minh",
+      "date": null,
+      "locator": "84 trang",
+      "status": "private-quarantined",
+      "notes": "Không nhập câu hoặc khóa vào ngân hàng chấm; chỉ là đầu mối ôn tập chưa kiểm chứng."
+    },
+    {
+      "id": "src-a1530f3fc66d",
+      "title": "Ngân hàng trắc nghiệm PLĐC câu hỏi 1–58",
+      "kind": "question-bank-pdf",
+      "publisher": "Studocu, người biên soạn/phiên bản chưa xác minh",
+      "date": null,
+      "locator": "47 trang",
+      "status": "private-quarantined",
+      "notes": "Khóa và độ cập nhật chưa xác minh; không dùng làm đáp án."
+    },
+    {
+      "id": "src-ec0004d38b7e",
+      "title": "PLĐC — giữa kỳ chương 1–4 (ghi chú Studocu)",
+      "kind": "study-notes-pdf",
+      "publisher": "Studocu, người biên soạn/phiên bản chưa xác minh",
+      "date": null,
+      "locator": "46 trang",
+      "status": "private-unverified",
+      "notes": "Lệch cách chia chương so với đề cương 302053; không dùng để xác lập phạm vi giữa kỳ chính thức."
+    },
+    {
+      "id": "src-b47f9485887d",
+      "title": "Tổng hợp kiến thức PLĐC (ghi CP101 trên tệp)",
+      "kind": "study-notes-pdf",
+      "publisher": "Studocu; mã học phần khác/không rõ",
+      "date": null,
+      "locator": "38 trang; có trang scan cần rà lại",
+      "status": "private-unverified",
+      "notes": "Không lấy làm căn cứ cho môn 302053."
+    },
+    {
+      "id": "src-efcee03331e1",
+      "title": "Ôn thi PLĐC TDTU — tóm tắt 8 chương",
+      "kind": "study-notes-pdf",
+      "publisher": "Studocu, người biên soạn/phiên bản chưa xác minh",
+      "date": null,
+      "locator": "6 trang",
+      "status": "private-unverified",
+      "notes": "Một số chương và tên chương không khớp đề cương chính thức; không dùng làm căn cứ đáp án."
+    },
+    {
+      "id": "src-ca1b2a96dec9",
+      "title": "Ôn tập PLĐC cuối kỳ — Đại học Tôn Đức Thắng",
+      "kind": "study-notes-pdf",
+      "publisher": "Studocu, người biên soạn/phiên bản chưa xác minh",
+      "date": null,
+      "locator": "75 trang; có trang scan cần rà lại",
+      "status": "private-unverified",
+      "notes": "Không dùng làm khóa; chỉ lưu riêng để tham khảo sau khi duyệt."
+    },
+    {
+      "id": "src-d89af74d9665",
+      "title": "Đề cương ôn tập cuối kỳ PLĐC TDTU",
+      "kind": "study-notes-pdf",
+      "publisher": "Studocu, người biên soạn/phiên bản chưa xác minh",
+      "date": null,
+      "locator": "22 trang; có trang scan cần rà lại",
+      "status": "private-unverified",
+      "notes": "Không thay thế đề cương chi tiết 302053."
+    },
+    {
+      "id": "src-5e30b2bceaf3",
+      "title": "Câu hỏi ôn tập PLĐC",
+      "kind": "question-bank-pdf",
+      "publisher": "Studocu, người biên soạn/phiên bản chưa xác minh",
+      "date": null,
+      "locator": "19 trang scan; toàn bộ cần rà OCR/ảnh",
+      "status": "private-quarantined",
+      "notes": "Chưa trích được chữ đáng tin; không dùng làm câu hỏi/đáp án."
+    },
+    {
+      "id": "src-bd476856326d",
+      "title": "Ngân hàng câu hỏi trắc nghiệm PLĐC (ĐH, CĐ)",
+      "kind": "question-bank-pdf",
+      "publisher": "Studocu, người biên soạn/phiên bản chưa xác minh",
+      "date": null,
+      "locator": "48 trang scan; toàn bộ cần rà OCR/ảnh",
+      "status": "private-quarantined",
+      "notes": "Nội dung nhiều môn/niên khóa có thể lẫn; không dùng làm khóa."
+    },
+    {
+      "id": "src-24a645f1f648",
+      "title": "Tài liệu ôn tập lớp 231203-203933",
+      "kind": "study-notes-pdf",
+      "publisher": "Studocu, người biên soạn/phiên bản chưa xác minh",
+      "date": null,
+      "locator": "35 trang scan; toàn bộ cần rà OCR/ảnh",
+      "status": "private-unverified",
+      "notes": "Chưa trích được lớp chữ đáng tin; giữ riêng."
+    },
+    {
+      "id": "src-7863efecb0eb",
+      "title": "Tóm tắt lý thuyết PLĐC 302053 Khoa Luật TDTU",
+      "kind": "study-notes-pdf",
+      "publisher": "Studocu; nguồn/tác giả chưa xác minh",
+      "date": null,
+      "locator": "8 trang scan; toàn bộ cần rà OCR/ảnh",
+      "status": "private-unverified",
+      "notes": "Không dùng làm khóa hoặc nguồn đã xác minh."
+    },
+    {
+      "id": "src-be54b28f0521",
+      "title": "Đề cương ôn tập cuối kỳ PLĐC (kết hợp giữa kỳ)",
+      "kind": "study-notes-pdf",
+      "publisher": "Studocu, người biên soạn/phiên bản chưa xác minh",
+      "date": null,
+      "locator": "19 trang scan; toàn bộ cần rà OCR/ảnh",
+      "status": "private-unverified",
+      "notes": "Không khẳng định phạm vi/format thi chính thức."
+    },
+    {
+      "id": "src-2286e0f9e32c",
+      "title": "Đề thi cuối học kỳ 1 PLĐC GELA220405",
+      "kind": "exam-pdf",
+      "publisher": "Studocu; mã môn khác với 302053",
+      "date": null,
+      "locator": "10 trang scan; toàn bộ cần rà OCR/ảnh",
+      "status": "private-quarantined",
+      "notes": "Mã học phần khác; không dùng nội dung hay thời lượng để suy ra kỳ thi 302053."
+    },
+    {
+      "id": "src-31d402c88eca",
+      "title": "Đề thi cuối kỳ PLĐC GELA220405 — đề số 05",
+      "kind": "exam-pdf",
+      "publisher": "Studocu; mã môn khác với 302053",
+      "date": null,
+      "locator": "10 trang scan; toàn bộ cần rà OCR/ảnh",
+      "status": "private-quarantined",
+      "notes": "Mã học phần khác; không dùng nội dung hay thời lượng để suy ra kỳ thi 302053."
+    }
+  ]
+}
